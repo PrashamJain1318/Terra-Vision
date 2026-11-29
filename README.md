@@ -1,8 +1,8 @@
-# 🌍 LocalLens AI — Global AI Travel Operating System
+# 🌍 TerraVsion — Global AI Travel Operating System
 
 > **"Your AI Travel Companion Everywhere."**
 
-LocalLens AI is a FAANG-grade, multi-agent AI travel operating system that combines **Google Maps spatial intelligence, Gemini AI enrichment, Apple Maps information sheets, Linear ergonomics, Airbnb discovery cards, and Vercel telemetry widgets**.
+Terra Vision is a FAANG-grade, multi-agent AI travel operating system that combines **Google Maps spatial intelligence, Gemini AI enrichment, Apple Maps information sheets, Linear ergonomics, Airbnb discovery cards, and Vercel telemetry widgets**.
 
 ---
 
